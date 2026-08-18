@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<network-security-config>
+
+    <!--
+        Permitimos tráfico sin TLS porque
+        nuestro ESP32 utiliza:
+
+        ws://192.168.4.1:81/
+
+        y no:
+
+        wss://
+    -->
+
+    <base-config
+        cleartextTrafficPermitted="true" />
+
+</network-security-config>
